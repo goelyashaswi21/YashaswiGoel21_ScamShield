@@ -1,0 +1,48 @@
+{
+  "header": {
+    "label": "AI Analysis Tool",
+    "title": "Transcript Analyze करें",
+    "description": "कोई भी संदिग्ध कॉल रिकॉर्डिंग का टेक्स्ट, SMS या WhatsApp मेसेज नीचे पेस्ट करें। हमारा AI इसे चेक करके तुरंत रिस्क रिपोर्ट देगा।"
+  },
+  "input": {
+    "label": "Transcript डालें",
+    "load_sample": "Sample (उदाहरण) transcript लोड करें",
+    "placeholder": "संदिग्ध कॉल रिकॉर्डिंग का टेक्स्ट, SMS या WhatsApp मेसेज यहां पेस्ट करें…",
+    "characters": "characters",
+    "limit_reached": "अधिकतम लिमिट पूरी हो गई है। आगे का टेक्स्ट हटा दिया गया है।",
+    "language": "Language:"
+  },
+  "actions": {
+    "analyze_btn": "Transcript Analyze करें"
+  },
+  "results": {
+    "label": "Analysis पूरा हुआ",
+    "title": "Risk रिपोर्ट",
+    "risk_levels": {
+      "low": "कम जोखिम",
+      "medium": "मध्यम जोखिम",
+      "high": "गंभीर जोखिम",
+      "critical": "अत्यधिक गंभीर जोखिम"
+    },
+    "red_flags_header": "खतरे के निशान (Red Flags)",
+    "indicators_identified": "{count} खतरे के निशान मिले",
+    "recommended_action_header": "आपको क्या करना चाहिए",
+    "explanation_header": "यह क्या मामला है?",
+    "risk_score_label": "Risk Score",
+    "confidence_label": "Confidence",
+    "analyzed_in": "Analysis का समय",
+    "file_report": "cybercrime.gov.in पर रिपोर्ट करें",
+    "helpline": "Cyber Helpline 1930 पर कॉल करें"
+  },
+  "loading": {
+    "init": "AI स्कैन शुरू हो रहा है…",
+    "phrases": [
+      "भाषा की जांच हो रही है…",
+      "जल्दबाजी या दबाव चेक किया जा रहा है…",
+      "फर्जी पुलिस या अधिकारी के तरीके पहचाने जा रहे हैं…",
+      "पैसों से जुड़ी धोखाधड़ी जांची जा रही है…",
+      "Hinglish पैटर्न समझे जा रहे हैं…",
+      "रिपोर्ट बनाई जा रही है…"
+    ]
+  }
+}

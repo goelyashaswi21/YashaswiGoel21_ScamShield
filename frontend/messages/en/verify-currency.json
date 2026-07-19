@@ -1,0 +1,37 @@
+{
+  "header": {
+    "title": "Currency Verifier",
+    "subtitle": "Counterfeit Note CV Analysis — Scoped for Indian Rs 500 Banknotes"
+  },
+  "disclaimer": {
+    "badge": "🚨 Scoped Beta Scan:",
+    "text": "This system analyzes 3 specific RBI visual markers for Rs 500 notes: Mahatma Gandhi watermark boundaries, security thread patterns, and typography progressive scaling. It serves as an assistive tool for investigative leads — not a certified legal authenticity device."
+  },
+  "upload": {
+    "title": "Upload Banknote Photo",
+    "desc": "Drag and drop your Rs 500 banknote image, or click to browse files (JPG, PNG).",
+    "or": "OR",
+    "launch_camera": "Launch Device Camera",
+    "live_feed": "LIVE CAMERA FEED",
+    "cancel": "Cancel",
+    "clear": "Clear Scanning Preview",
+    "authenticate": "Authenticate Note"
+  },
+  "empty_state": {
+    "title": "Awaiting Authenticator Trigger",
+    "desc": "Upload or capture a banknote photo on the left, then click \"Authenticate Note\" to inspect visual security flags."
+  },
+  "results": {
+    "confidence": "Confidence Score",
+    "serial": "Extracted Serial Number",
+    "visual_audit": "Visual Audit Results"
+  },
+  "verdicts": {
+    "genuine_title": "Likely Genuine Note",
+    "genuine_desc": "Watermarks, typography, and optical threads match RBI currency standards.",
+    "counterfeit_title": "Likely Counterfeit Detected",
+    "counterfeit_desc": "Critical structural errors matching recurrent scam note patterns were detected.",
+    "inconclusive_title": "Inconclusive / Low Visibility",
+    "inconclusive_desc": "Key security features obscured. Image could not be forensically authenticated."
+  }
+}

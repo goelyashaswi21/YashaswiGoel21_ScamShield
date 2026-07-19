@@ -1,0 +1,25 @@
+{
+  "crisis_label": "The Crisis",
+  "crisis_headline_pt1": "India is under a",
+  "crisis_headline_pt2": "digital siege.",
+  "crisis_body": "Cyber fraud in India has grown into a national emergency. Real people — teachers, retirees, students — are being psychologically manipulated into losing their life savings in minutes.",
+  "growth_label": "Year-over-Year Growth",
+  "growth_headline": "The problem is accelerating.",
+  "response_label": "Our Response",
+  "response_headline_pt1": "ScamShield: real-time defense,",
+  "response_headline_pt2": "zero complexity.",
+  "response_body": "We built ScamShield to give every person in India a free, instant way to check if a message or call is a scam — no technical knowledge required. Paste the text, get a verdict.",
+  "cta_button": "Try it now — it's free",
+  "sources_label": "Data Sources",
+  "stats": {
+    "financial": "Financial losses reported in 2023",
+    "cases": "Cybercrime cases filed (2023)",
+    "victims": "Victims are aged 18–35",
+    "helpline": "National Cyber Crime Helpline Number"
+  },
+  "timeline": {
+    "cases_2021": "2.5L cases",
+    "cases_2022": "4.9L cases",
+    "cases_2023": "7L+ cases"
+  }
+}

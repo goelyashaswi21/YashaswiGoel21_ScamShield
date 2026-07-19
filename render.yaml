@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: scamshield-backend
+    env: python
+    buildCommand: "pip install -r backend/requirements.txt"
+    startCommand: "cd backend && gunicorn main:app --worker-class uvicorn.workers.UvicornWorker --bind 0.0.0.0:$PORT"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: SCAMSHIELD_DEMO_MODE
+        value: "true"
+      - key: CORS_ORIGINS
+        value: "" # Overridden in Render Dashboard (e.g. https://scamshield.vercel.app)
+      - key: OPENAI_API_KEY
+        value: "" # Requires manual injection
+      - key: TWILIO_ACCOUNT_SID
+        value: "" # Requires manual injection
+      - key: TWILIO_AUTH_TOKEN
+        value: "" # Requires manual injection
+      - key: TWILIO_PHONE_NUMBER
+        value: "" # Requires manual injection
+      - key: DATABASE_URL
+        value: "sqlite:///./scamshield_intel.db"
+    disk:
+      name: scamshield-sqlite-disk
+      mountPath: /opt/render/project/src/backend/scamshield_intel.db
+      sizeGB: 1

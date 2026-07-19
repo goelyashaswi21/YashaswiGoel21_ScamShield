@@ -1,0 +1,16 @@
+{
+  "welcome": "Namaste! I am your ScamShield AI assistant. Paste any suspicious SMS, WhatsApp message, or call transcript here and I will tell you if it's safe.",
+  "errors": {
+    "process": "Sorry, I couldn't process that properly.",
+    "network": "There was a network error. Please check your connection and try again."
+  },
+  "header": {
+    "title": "ScamShield AI",
+    "subtitle": "Online • Official Account"
+  },
+  "chat": {
+    "encryption_notice": "Your reports are securely connected to the Fusion Command Center.",
+    "analyzing": "Analyzing message...",
+    "placeholder": "Message ScamShield..."
+  }
+}

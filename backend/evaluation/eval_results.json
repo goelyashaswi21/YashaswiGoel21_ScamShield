@@ -1,0 +1,497 @@
+{
+  "accuracy": 0.9136,
+  "macro_precision": 0.9295,
+  "macro_recall": 0.9061,
+  "macro_f1": 0.91,
+  "fpr_legitimate": 0.0,
+  "total_examples": 81,
+  "total_correct": 74,
+  "per_example": [
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 90.0
+    },
+    {
+      "true": "upi_payment_fraud",
+      "pred": "upi_payment_fraud",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 99
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "digital_arrest_impersonation",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "digital_arrest_impersonation",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "digital_arrest_impersonation",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 99
+    },
+    {
+      "true": "job_or_lottery_scam",
+      "pred": "job_or_lottery_scam",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "digital_arrest_impersonation",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "courier_customs_scam",
+      "pred": "courier_customs_scam",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "upi_payment_fraud",
+      "pred": "upi_payment_fraud",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "upi_payment_fraud",
+      "pred": "upi_payment_fraud",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "counterfeit_currency",
+      "pred": "counterfeit_currency",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "job_or_lottery_scam",
+      "pred": "job_or_lottery_scam",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "counterfeit_currency",
+      "pred": "counterfeit_currency",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "loan_or_investment_fraud",
+      "pred": "loan_or_investment_fraud",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 99
+    },
+    {
+      "true": "job_or_lottery_scam",
+      "pred": "job_or_lottery_scam",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "loan_or_investment_fraud",
+      "pred": "loan_or_investment_fraud",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 99
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "digital_arrest_impersonation",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "courier_customs_scam",
+      "pred": "digital_arrest_impersonation",
+      "correct": false,
+      "confidence": 75
+    },
+    {
+      "true": "loan_or_investment_fraud",
+      "pred": "loan_or_investment_fraud",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 99
+    },
+    {
+      "true": "courier_customs_scam",
+      "pred": "digital_arrest_impersonation",
+      "correct": false,
+      "confidence": 75
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 99
+    },
+    {
+      "true": "loan_or_investment_fraud",
+      "pred": "loan_or_investment_fraud",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "courier_customs_scam",
+      "pred": "courier_customs_scam",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 99
+    },
+    {
+      "true": "upi_payment_fraud",
+      "pred": "phishing_credential_theft",
+      "correct": false,
+      "confidence": 75
+    },
+    {
+      "true": "courier_customs_scam",
+      "pred": "courier_customs_scam",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "job_or_lottery_scam",
+      "pred": "job_or_lottery_scam",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "courier_customs_scam",
+      "pred": "courier_customs_scam",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "courier_customs_scam",
+      "pred": "courier_customs_scam",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "legitimate",
+      "correct": false,
+      "confidence": 99
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "digital_arrest_impersonation",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "job_or_lottery_scam",
+      "pred": "legitimate",
+      "correct": false,
+      "confidence": 99
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "digital_arrest_impersonation",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "job_or_lottery_scam",
+      "pred": "job_or_lottery_scam",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 90.0
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "digital_arrest_impersonation",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "counterfeit_currency",
+      "pred": "counterfeit_currency",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "upi_payment_fraud",
+      "pred": "upi_payment_fraud",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "digital_arrest_impersonation",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 90.0
+    },
+    {
+      "true": "counterfeit_currency",
+      "pred": "counterfeit_currency",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "upi_payment_fraud",
+      "pred": "job_or_lottery_scam",
+      "correct": false,
+      "confidence": 75
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "counterfeit_currency",
+      "pred": "counterfeit_currency",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "counterfeit_currency",
+      "pred": "counterfeit_currency",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "loan_or_investment_fraud",
+      "pred": "loan_or_investment_fraud",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "upi_payment_fraud",
+      "pred": "job_or_lottery_scam",
+      "correct": false,
+      "confidence": 90
+    },
+    {
+      "true": "counterfeit_currency",
+      "pred": "counterfeit_currency",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 90.0
+    },
+    {
+      "true": "upi_payment_fraud",
+      "pred": "upi_payment_fraud",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "courier_customs_scam",
+      "pred": "courier_customs_scam",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "counterfeit_currency",
+      "pred": "counterfeit_currency",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "courier_customs_scam",
+      "pred": "courier_customs_scam",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "digital_arrest_impersonation",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "job_or_lottery_scam",
+      "pred": "job_or_lottery_scam",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "digital_arrest_impersonation",
+      "pred": "digital_arrest_impersonation",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "courier_customs_scam",
+      "pred": "courier_customs_scam",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "counterfeit_currency",
+      "pred": "counterfeit_currency",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "counterfeit_currency",
+      "pred": "counterfeit_currency",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "job_or_lottery_scam",
+      "pred": "job_or_lottery_scam",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "courier_customs_scam",
+      "pred": "courier_customs_scam",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "job_or_lottery_scam",
+      "pred": "job_or_lottery_scam",
+      "correct": true,
+      "confidence": 98
+    },
+    {
+      "true": "phishing_credential_theft",
+      "pred": "phishing_credential_theft",
+      "correct": true,
+      "confidence": 75
+    },
+    {
+      "true": "counterfeit_currency",
+      "pred": "counterfeit_currency",
+      "correct": true,
+      "confidence": 90
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 99
+    },
+    {
+      "true": "legitimate",
+      "pred": "legitimate",
+      "correct": true,
+      "confidence": 90.0
+    }
+  ]
+}

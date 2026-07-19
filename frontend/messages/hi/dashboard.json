@@ -1,0 +1,41 @@
+{
+  "header": {
+    "title": "कमांड सेंटर",
+    "subtitle": "इंटेलिजेंस फ्यूजन डैशबोर्ड — रियल-टाइम थ्रेट मॉनिटरिंग",
+    "live": "लाइव"
+  },
+  "stats": {
+    "total_cases": "कुल रिपोर्ट",
+    "cases_today": "आज की रिपोर्ट",
+    "campaigns": "स्कैम ग्रुप",
+    "avg_confidence": "औसत एक्यूरेसी",
+    "critical": "अति संवेदनशील",
+    "high_risk": "हाई-रिस्क"
+  },
+  "tabs": {
+    "live_feed": "लाइव केस फीड",
+    "active_campaigns": "एक्टिव कैंपेन ({count})"
+  },
+  "states": {
+    "loading": "इंटेलिजेंस डेटा लोड हो रहा है...",
+    "no_cases": "अभी कोई केस रिपोर्ट नहीं मिला।",
+    "no_campaigns": "अभी कोई स्कैम कैंपेन नहीं मिला।"
+  },
+  "cards": {
+    "generated_via": "रिपोर्ट सोर्स",
+    "confidence": "भरोसा",
+    "chain_of_custody": "चेन ऑफ कस्टडी",
+    "action": "एक्शन",
+    "module": "मॉड्यूल",
+    "details": "डिटेल्स",
+    "red_flags": "खतरे के संकेत",
+    "recommendation": "क्या करें",
+    "generated_at": "जनरेट समय",
+    "download_case": "इंटेलिजेंस फाइल पैकेज (.pdf)",
+    "generating": "जनरेट हो रहा है...",
+    "threat_types": "स्कैम के प्रकार",
+    "cities": "शहर",
+    "shared_identifiers": "लिंक की गई जानकारी",
+    "download_campaign": "कैंपेन इंटेलिजेंस पैकेज"
+  }
+}

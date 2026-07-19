@@ -1,0 +1,48 @@
+{
+  "header": {
+    "label": "AI Analysis Tool",
+    "title": "Analyze a transcript",
+    "description": "Paste any suspicious call transcript, SMS, or chat message below. Our AI will identify scam patterns and give you a risk report."
+  },
+  "input": {
+    "label": "Transcript Input",
+    "load_sample": "Load sample scam transcript",
+    "placeholder": "Paste the suspicious call transcript, SMS, or chat message here…",
+    "characters": "characters",
+    "limit_reached": "Maximum character limit reached. Text has been truncated.",
+    "language": "Language:"
+  },
+  "actions": {
+    "analyze_btn": "Analyze Transcript"
+  },
+  "results": {
+    "label": "Analysis Complete",
+    "title": "Risk Report",
+    "risk_levels": {
+      "low": "Low Risk",
+      "medium": "Medium Risk",
+      "high": "High Risk",
+      "critical": "Critical Risk"
+    },
+    "red_flags_header": "Detected Red Flags",
+    "indicators_identified": "{count} indicator(s) identified",
+    "recommended_action_header": "Recommended Action",
+    "explanation_header": "What's happening?",
+    "risk_score_label": "Risk Score",
+    "confidence_label": "Confidence",
+    "analyzed_in": "Analyzed in",
+    "file_report": "File a report at cybercrime.gov.in",
+    "helpline": "Call Cyber Helpline 1930"
+  },
+  "loading": {
+    "init": "Initializing neural scan…",
+    "phrases": [
+      "Extracting linguistic cues…",
+      "Evaluating sense of urgency…",
+      "Matching authority signatures…",
+      "Validating financial triggers…",
+      "Analyzing Hinglish patterns…",
+      "Compiling reports…"
+    ]
+  }
+}

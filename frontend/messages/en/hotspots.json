@@ -1,0 +1,25 @@
+{
+  "header": {
+    "title": "Geospatial Intelligence Hotspots",
+    "subtitle": "LIVE THREAT DENSITY"
+  },
+  "filters": {
+    "timeline": "Timeline",
+    "24h": "24H",
+    "7d": "7D",
+    "all": "ALL"
+  },
+  "legend": {
+    "title": "Legend",
+    "critical": "Critical Cyber Threat",
+    "high": "High Cyber Threat",
+    "medium": "Medium Activity Zone",
+    "low": "Low Risk Pattern"
+  },
+  "map_popup": {
+    "location": "Location",
+    "risk_score": "Risk Score",
+    "cluster": "High-Density Threat Cluster",
+    "view_fusion": "View in Fusion Layer"
+  }
+}

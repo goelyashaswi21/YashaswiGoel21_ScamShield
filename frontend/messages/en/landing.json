@@ -1,0 +1,49 @@
+{
+  "hero": {
+    "badge": "Built for the India Digital Safety Hackathon",
+    "headline_pt1": "Detect scams ",
+    "headline_highlight": "before",
+    "headline_pt2": " they take everything.",
+    "subheadline": "Paste a call transcript or suspicious message. ScamShield's AI identifies digital arrest scams, UPI fraud, and phishing attacks in seconds — with a risk score and clear action steps.",
+    "cta_analyze": "Analyze a Transcript",
+    "cta_impact": "See the impact data",
+    "scroll_cue": "Scroll to learn more"
+  },
+  "stats": {
+    "fraud_loss_value": "10000",
+    "fraud_loss_suffix": " Cr+",
+    "fraud_loss_label": "Lost to cyber fraud in India (2023)",
+    "fraud_loss_prefix": "₹",
+    "cases_filed_value": "7",
+    "cases_filed_suffix": "L+",
+    "cases_filed_label": "Cybercrime cases filed in 2023",
+    "unaware_value": "66",
+    "unaware_suffix": "%",
+    "unaware_label": "Victims unaware it was a scam during the call"
+  },
+  "problem": {
+    "label": "The Threat Landscape",
+    "heading": "Three scam vectors. One real-time detector.",
+    "digital_arrest_title": "Digital Arrest Scams",
+    "digital_arrest_desc": "Impersonators posing as CBI, ED, or police officers threaten 'digital arrest' over video call to extort money under false charges.",
+    "upi_title": "UPI & Banking Fraud",
+    "upi_desc": "Victims tricked into sending money via UPI under pretexts of KYC verification, prize collection, or account unblocking.",
+    "sms_title": "SMS Phishing",
+    "sms_desc": "Fraudulent SMS messages impersonating TRAI, banks, or government bodies with malicious links to steal credentials."
+  },
+  "how_it_works": {
+    "label": "How it works",
+    "heading": "From transcript to verdict in seconds.",
+    "step1_title": "Paste the transcript",
+    "step1_body": "Copy any suspicious call transcript, SMS, or chat message into the analyzer.",
+    "step2_title": "AI scans for patterns",
+    "step2_body": "Our model identifies scam indicators, authority impersonation, urgency tactics, and payment pressure in seconds.",
+    "step3_title": "Get your risk report",
+    "step3_body": "See a risk score, scam type, highlighted red flags, and exactly what action to take."
+  },
+  "cta_strip": {
+    "headline": "Suspicious message? Check it now.",
+    "body": "Free, instant analysis. No account required. Protect yourself and your family in seconds.",
+    "button": "Start Free Analysis"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "nav": {
+    "app_name": "ScamShield",
+    "subtitle": "Public Safety Intelligence",
+    "analysts_badge": "Analysts",
+    "citizens_badge": "Citizens",
+    "command_center": "Command Center",
+    "network_map": "Network Map",
+    "hotspots": "Hotspots",
+    "whatsapp_shield": "WhatsApp Shield",
+    "currency_scanner": "Currency Scanner",
+    "live_protection": "Live Call Protection",
+    "analyze_now": "Analyze Now"
+  },
+  "footer": {
+    "tagline": "ScamShield · Built for India's Digital Safety",
+    "report_scams": "Report scams:",
+    "helpline": "Helpline:"
+  },
+  "language": {
+    "confirm_hi": "Hindi में जारी रखें? (Switch to Hindi)",
+    "confirm_en": "Continue in English? (अंग्रेज़ी में जारी रखें)"
+  }
+}

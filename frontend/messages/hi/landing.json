@@ -1,0 +1,49 @@
+{
+  "hero": {
+    "badge": "India Digital Safety Hackathon के लिए बनाया गया",
+    "headline_pt1": "Scam का पता लगाएं ",
+    "headline_highlight": "इससे पहले",
+    "headline_pt2": " कि आपकी मेहनत की कमाई लुट जाए।",
+    "subheadline": "कोई भी संदिग्ध कॉल या मेसेज यहां पेस्ट करें। ScamShield का AI कुछ ही सेकंड में 'Digital Arrest', UPI fraud और phishing को पकड़ लेता है — और आपको बताता है कि आगे क्या करना है।",
+    "cta_analyze": "Transcript Analyze करें",
+    "cta_impact": "डेटा और इम्पैक्ट देखें",
+    "scroll_cue": "और जानने के लिए नीचे जाएं"
+  },
+  "stats": {
+    "fraud_loss_value": "10000",
+    "fraud_loss_suffix": " Cr+",
+    "fraud_loss_label": "भारत में cyber fraud से हुआ नुकसान (2023)",
+    "fraud_loss_prefix": "₹",
+    "cases_filed_value": "7",
+    "cases_filed_suffix": "L+",
+    "cases_filed_label": "2023 में दर्ज हुए cybercrime केस",
+    "unaware_value": "66",
+    "unaware_suffix": "%",
+    "unaware_label": "लोगों को कॉल के दौरान पता ही नहीं चला कि उनके साथ scam हो रहा है"
+  },
+  "problem": {
+    "label": "सबसे बड़े खतरे",
+    "heading": "तीन बड़े Scam. एक पक्का समाधान।",
+    "digital_arrest_title": "Digital Arrest Scams",
+    "digital_arrest_desc": "Scammer खुद को CBI, ED या पुलिस बताकर वीडियो कॉल पर 'digital arrest' की धमकी देते हैं और डराकर पैसे ऐंठते हैं।",
+    "upi_title": "UPI और Banking Fraud",
+    "upi_desc": "KYC अपडेट, लॉटरी या बैंक अकाउंट ब्लॉक होने का डर दिखाकर लोगों से UPI के ज़रिए पैसे ट्रांसफर करवा लिए जाते हैं।",
+    "sms_title": "SMS Phishing",
+    "sms_desc": "TRAI, बैंक या सरकारी एजेंसी के नाम से आने वाले SMS, जिनमें खतरनाक link होते हैं जो आपकी डिटेल्स चुरा लेते हैं।"
+  },
+  "how_it_works": {
+    "label": "ये कैसे काम करता है",
+    "heading": "मेसेज से लेकर रिपोर्ट तक, बस कुछ सेकंड में।",
+    "step1_title": "Transcript पेस्ट करें",
+    "step1_body": "कोई भी संदिग्ध कॉल रिकॉर्डिंग का टेक्स्ट, SMS, या WhatsApp मेसेज एनालाइज़र में कॉपी करें।",
+    "step2_title": "AI स्कैन करेगा",
+    "step2_body": "हमारा सिस्टम नकली पुलिस, जल्दबाजी के तरीके और पैसे मांगने के दबाव को तुरंत पहचान लेता है।",
+    "step3_title": "अपनी रिस्क रिपोर्ट पाएं",
+    "step3_body": "जानें कि ये scam है या नहीं, खतरे के निशान (red flags) क्या हैं, और आपको तुरंत क्या एक्शन लेना चाहिए।"
+  },
+  "cta_strip": {
+    "headline": "संदिग्ध मेसेज आया है? तुरंत चेक करें।",
+    "body": "फ्री, तेज़ जांच। कोई अकाउंट बनाने की ज़रूरत नहीं। खुद को और अपने परिवार को सेफ रखें।",
+    "button": "फ्री Analysis शुरू करें"
+  }
+}

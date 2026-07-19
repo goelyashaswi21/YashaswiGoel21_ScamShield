@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.npm/
+
+# Databases and local state
+*.db
+*.sqlite3
+*.log
+.scannerwork/
+
+# OS files
+.DS_Store
+Thumbs.db

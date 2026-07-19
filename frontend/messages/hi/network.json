@@ -1,0 +1,23 @@
+{
+  "header": {
+    "title": "फ्रॉड नेटवर्क मैपिंग",
+    "subtitle": "विजुअल ग्राफ रेंडरिंग"
+  },
+  "stats": {
+    "clusters": "स्कैम ग्रुप",
+    "flag_nodes": "सस्पेक्ट नोड्स"
+  },
+  "search": {
+    "placeholder": "सर्च करें..."
+  },
+  "panel": {
+    "details": "{type} डिटेल्स",
+    "risk_assessed": "रिस्क लेवल",
+    "connections": "कनेक्शन",
+    "edges": "लिंक",
+    "core_infrastructure": "मेन इंफ्रास्ट्रक्चर",
+    "core_desc": "इस नंबर/अकाउंट के बहुत सारे लिंक हैं ({centrality})। यह कई फ्रॉड केस से जुड़ा मुख्य पॉइंट हो सकता है।",
+    "extracted_threats": "सस्पेक्ट की जानकारी",
+    "involved_cases": "जुड़े हुए फ्रॉड केस"
+  }
+}

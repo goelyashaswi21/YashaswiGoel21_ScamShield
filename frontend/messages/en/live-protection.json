@@ -1,0 +1,32 @@
+{
+  "header": {
+    "title": "Real-Time Call Protection",
+    "desc": "ScamShield instantly blocks digital arrest scams mid-conversation. Click the microphone and read a scam script out loud to watch the AI aggregate risk in real time."
+  },
+  "controls": {
+    "monitoring": "Monitoring Live",
+    "start": "Start Simulator"
+  },
+  "status": {
+    "critical": "CRITICAL RISK DETECTED",
+    "active": "GUARDIAN ACTIVE",
+    "awaiting": "AWAITING AUDIO",
+    "polling": "Polling AI Engine..."
+  },
+  "canvas": {
+    "press_mic": "Press microphone to begin local transcription"
+  },
+  "escalation": {
+    "title": "Digital Arrest Scam Detected",
+    "desc": "ScamShield has automatically captured this threat and logged it in the Intelligence Fusion Center.",
+    "action": "ACTION: BLOCK & REPORT"
+  },
+  "transcript": {
+    "title": "Live Transcription",
+    "awaiting": "Awaiting speech input..."
+  },
+  "assessment": {
+    "title": "Live Threat Assessment",
+    "no_threat": "No threat flagged."
+  }
+}

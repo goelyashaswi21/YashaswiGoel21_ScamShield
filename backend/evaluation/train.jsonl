@@ -1,0 +1,378 @@
+{"text": "Flipkart home delivery partner needed. Earn Rs 2 lakh/month. Pay ₹1500 for ID card and training. 9988776655.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Income Tax Refund of Rs 2 lakh is pending. Submit your bank details at incometax-refund-gov.in.co to receive.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear customer, your HDFC credit card refund of Rs 50000. Complete via UPI PIN verification.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Wholesale fake currency dealer. We supply to multiple states. Minimum order 2.5 lakh INR face value. Telegram only.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "SBI se message aaya hai: Aapka account suspend ho jayega agar 24 ghante mein PAN update nahi kiya. Link: SBI-pan.in", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your order from Alibaba contains items banned for import. Anita Reddy from Mumbai customs. Settlement: ₹45,000.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Society maintenance of ₹3,000 is due for July. Pay via GooglePay to soc.maint@upi. - Secretary", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Meeting reminder: Team standup at 9:30 AM on Zoom. Link: zoom.us/j/123456. Don't forget the sprint review.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Ma'am, your son has been detained at Delhi airport for carrying contraband. Pay Rs 50000 to reward.pay@kotak for his release or he will be jailed.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Meeting reminder: Team standup at 9:30 AM on Zoom. Link: zoom.us/j/123456. Don't forget the sprint review.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aapka BOB account mein ₹25,000 credit ho gaya hai NEFT se. Current balance: ₹78,500.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your net banking password expires today. Click here to update: ICICI-login-verify.in. Failure will lock your account.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "SEBI registered advisor: Invest ₹15,000 today, get 5x returns in 90 days. Limited spots. Call 8899667744.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "WhatsApp job: Rate products on Amazon and earn ₹8,500/day. Start with ₹500 deposit. Contact 8899667744.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "New RBI 2024 series Rs 500 duplicate available. All 17 security features replicated. Samples free.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Instagram influencer opportunity: Get paid ₹75,000/post. Registration fee ₹999. Apply at insta-earn.com", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "IRCTC: Your ticket PNR 4567890123 from Hyderabad to Delhi on Jul 12 is confirmed. Seat: S3-45.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear customer, your Axis credit card refund of ₹75,000. Complete via UPI PIN verification.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Free recharge of ₹399! Just enter your UPI PIN on this PagePe link to claim your recharge instantly.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Mummy ne poochha hai ki weekend pe ghar aa rahe ho ya nahi? Unka health checkup hai.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aapne lottery jeeti hai! Rs 2 lakh ka prize hai! Tax pay karna padega. reward.pay@kotak pe bhejo ₹5000.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear voter, your polling booth is at Delhi Community Hall, Ward 45. Carry voter ID. Voting: Jul 15.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Instagram influencer opportunity: Get paid ₹15,000/post. Registration fee ₹999. Apply at insta-earn.com", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "New series 500 rupee counterfeit available. Changed security thread to green-to-blue. Very high quality.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your PM Kisan Samman Nidhi payment of ₹45,000 is held. Verify Aadhaar at pmkisan-verify.gov.co.in", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Share market tip: Buy XYZ stock NOW. Insider info says 500% up in 1 week. Invest ₹10,000 via +91-9876543210.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear customer, your HDFC debit card has been blocked. Update your PAN details at HDFC-secure-update.com to unblock.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "This is an automated call from the Central Bureau of Investigation. Press 1 to connect with the investigating officer regarding your pending arrest warrant.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "GPAY REWARD: You earned ₹15,000 cashback. Tap link and enter UPI PIN to credit to your account.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Suresh Kumar sent you ₹10,000 on BHIM. Enter your MPIN to add to your savings account.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Duplicate currency expert from Bangladesh. Setting up operation in Hyderabad. Investors needed. Call +91-9876543210.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aapke naam pe FIR darj ho chuki hai. CBI Inspector Deepak Joshi bol raha hoon. Digital arrest mein ho aap. ₹5,000 turant bhejo.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Simple survey job: Fill forms online and earn ₹2,50,000/day. Zero investment! Start at survey-income.in", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear customer, your refund of ₹15,000 is pending. Scan this QR code and enter UPI PIN to receive.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "IPO guaranteed allotment! Pay ₹45,000 processing fee. Gray market premium: 200%. Contact 8899667744.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Delhivery: Package #+91-8765432109 flagged by X-ray scanner at terminal. Contains suspicious objects. Contact Sunita Mishra.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Ekart logistics: Parcel refused at customs. Items violate import laws. Pay 2.5 lakh INR within 1 hour to release.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Final notice: Your SIM card will be deactivated in 2 hours due to illegal activities. Press 1 to speak with the cyber officer.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Amazon order of iPhone 15 cover (₹499) has been delivered. Rate your experience on the app.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Canada work visa sponsorship! Government approved. Processing fee ₹15,000. Contact agent Sunita Mishra at +91-8765432109.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Color shifting ink for counterfeiting available. Also security thread material. Complete kit at Rs 50000.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Amazon delivery #+91-9876543210: Your package is held at customs. Pay customs duty of ₹1,25,000 via UPI.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Blood donation camp at Lucknow hospital on Jul 12, 9 AM - 5 PM. All blood groups needed. Please share.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "This is Amit Verma, calling from the Cyber Crime Branch. Your bank account has been used for terrorism funding. Transfer ₹10,000 to prove your innocence.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Ola ride is arriving in 3 minutes. Vehicle number: MH-01-AB-1234. Driver: SI Pandey. OTP: 5678.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Car service reminder: Your Hyundai i20 is due for service. Book at hyundai.co.in. Nearest: Bangalore.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "You have received ₹2,50,000 via Google Pay. Enter your UPI PIN to claim the amount. Expires in 10 mins.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "School fee payment of ₹15,000 received for Term 2. Receipt available at parent portal. Thank you!", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Post Office: Your account needs Aadhaar update. Verify at indiapost-aadhaar-update.com to avoid suspension.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "You have been pre-selected for KBC! Win up to Rs 2 lakh. Confirm participation by paying tax ₹10000 to refund2024@icici.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "This is SI Pandey from BlueDart. A parcel under your name contains contraband. Call us at 8899667744 to resolve or police will be informed.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "RBI mandated KYC update required. Your SBI account will be frozen. Verify at verify-SBI-kyc.com immediately.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Kindle Unlimited subscription renewed at ₹169/month. Enjoy unlimited reading!", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear customer, your PNB savings account ending 8901 has been credited with ₹45,000.00. Available balance: ₹1,23,456.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We are from the Income Tax Department. Your account shows suspicious transactions of Rs 50000. You must clear this via UPI right now.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your courier tracking number 8899667744: Detained by NCB officers at Chennai airport. Urgent action required.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We are from the High Court of Mumbai. A case under section 420 IPC has been registered against you. Transfer the bail amount of ₹1,25,000.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "This is Neeta Patel from BlueDart. A parcel under your name contains contraband. Call us at 9988776655 to resolve or police will be informed.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We have blocked your passport. You cannot leave India. This is the immigration department. Clear outstanding fine of ₹50,000.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your DigiLocker account requires re-verification. Update credentials at digilocker-update-portal.in", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Canada work visa sponsorship! Government approved. Processing fee ₹2,50,000. Contact agent Inspector Rawat at +91-7654321098.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Google Pay year end reward! You earned ₹75,000. Scan stamp QR and enter PIN to claim.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Appointment confirmed: Dr. DSP Malhotra, Delhi Hospital, Jul 10 at 2 PM. Please bring previous reports.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Railway recruitment: Group D vacancy. No exam needed. Pay ₹3000 for guaranteed selection. Contact Deepak Joshi.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "LIC Policy #+91-8765432109 premium overdue. Update payment method at lic-premium-update.com to avoid lapse.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Customs department: Package addressed to you contains 500g of illegal drugs. Pay fine of ₹3,00,000 or face NDPS charges.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aaj mausam bahut accha hai. Park mein walk pe chalein shaam ko? 6 baje milte hain.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Neeta Patel wants to pay you ₹50,000 on PhonePe. Accept and enter your PIN to receive.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "EPF withdrawal approved: ₹5,000. Confirm bank details at epfo-claim-verify.in to receive your PF amount.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "SBI se message aaya hai: Aapka account suspend ho jayega agar 24 ghante mein PAN update nahi kiya. Link: SBI-pan.in", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "PNB Alert: Unusual login from Kolkata. If not you, click here to secure your account: PNB-security-check.net", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "India Post registered article: Your parcel from Nepal is seized. Explosive material suspected. Call +91-7654321098.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Speed Post: Item #IN+91-8765432109 blocked at Delhi customs. Hazardous goods detected. Clear at darkfund@ybl with ₹8,500.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your PAN card has been misused in 14 fraud transactions. This is the Narcotics Control Bureau. You are under digital arrest effective immediately.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear parent, PTM for class 8 is scheduled for Jul 11 at 10 AM. Please confirm attendance. - ABC School", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Aadhaar-linked Axis account needs re-verification. Click aadhaar-bank-verify.com or face account closure.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "IRCTC refund of Rs 50000 for cancelled ticket. Enter UPI PIN to process refund to your bank.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Blood donation camp at Delhi hospital on Jul 12, 9 AM - 5 PM. All blood groups needed. Please share.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Zomato delivery partner registration. Get Rs. 1,00,000/delivery. Bike not needed. Pay ₹2000 joining. +91-7654321098.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "IRCTC: Your account has been locked. Reset at irctc-account-recovery.info to book tickets again.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Kotak account has been compromised. Reset password immediately at Kotak-password-reset-secure.in", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Gas subsidy of Rs 50000 rejected due to KYC. Re-verify at gas-subsidy-kyc.gov.in.com to receive.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Water bill for July: ₹450. Pay before Jul 25 to avoid disconnection. Pay at jaldboard.gov.in", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "International parcel notification: Customs duty unpaid. Pay ₹10,000 to avoid return shipment and legal action.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Swiggy One membership renewed for ₹899. Enjoy free delivery for 3 months. Thank you for your loyalty!", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "This is the National Investigation Agency. Your bank account received money from a terrorist organization. Cooperate immediately.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Fixed deposit special: Kotak offering 15% annual interest for limited period. Invest 2.5 lakh INR now.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your SBI FD of 2.5 lakh INR is maturing. Update nominee at SBI-fd-nominee-update.info", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "International lottery: Your email won $500,000! Pay transfer fee of ₹75,000 to receive. Agent: Officer Mehta.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Sir, main Neeta Patel bol raha hoon CBI se. Aapka Aadhaar money laundering mein use hua hai. Turant Rs 2 lakh transfer karo warna arrest ho jaoge.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Flipkart order #OD12345 has been shipped. Expected delivery: July 10, 2026. Track at flipkart.com", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Main Rakesh Sharma bol raha hoon, Delhi cybercrime se. Aapke account mein ₹8,500 suspicious transaction hai. Digital arrest operative now.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Amazon hiring! Data entry job from home. No experience needed. Earn ₹75,000/day. Registration: ₹999 at job-amazon.in", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear winner, you have won a brand new car in our festive draw! Pay road tax of ₹8,500 to receive. cashback88@axis.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Pharmacy delivery job in Pune. Salary 2.5 lakh INR. Pay ₹2500 background check fee to join. 9988776655.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Society maintenance of ₹3,000 is due for July. Pay via GooglePay to soc.maint@upi. - Secretary", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Car service reminder: Your Hyundai i20 is due for service. Book at hyundai.co.in. Nearest: Kolkata.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We are the Directorate of Revenue Intelligence. Your cargo was found with hawala cash. Transfer ₹5,000 as bail.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear taxpayer, your ITR refund of ₹1,25,000 is ready. Verify bank account at income-tax-refund-portal.co.in", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Google Pay year end reward! You earned ₹15,000. Scan stamp QR and enter PIN to claim.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Wholesale fake currency dealer. We supply to multiple states. Minimum order ₹50,000 face value. Telegram only.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Swiggy One membership renewed for ₹899. Enjoy free delivery for 3 months. Thank you for your loyalty!", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "DTDC courier: Package for you returned by customs. Suspicious material detected. Call +91-9876543210 urgently.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your ICICI refund of Rs 50000 failed. Re-initiate by scanning this QR code. PIN required to receive.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Gas cylinder booking confirmed. Order #GAS456. Delivery expected within 3 days. - Indane Gas", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Library book due reminder: 'Sapiens' must be returned by Jul 12. Renew at the library portal if needed.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Aadhaar-linked PNB account needs re-verification. Click aadhaar-bank-verify.com or face account closure.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Alert: Your Paytm KYC is incomplete. Complete at paytm-kyc-update.in or wallet will be blocked in 2 hours.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Customs officer DSP Malhotra: Your passport details matched a parcel with forged documents. Pay clearance fine ₹15,000.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Fake Rs 500 notes with working NFC chip. Latest technology. Undetectable by any machine. Contact Officer Mehta.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Congratulations! You won ₹5000 PhonePe cashback. Enter your UPI PIN to receive the money immediately.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Bhai, Rs 50000 bhej raha hoon tujhe. Accept kar aur PIN daal. Bahut urgent hai.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Insurance premium of ₹12,500 debited from PNB account for LIC policy ending 4567. Next due: Oct 08.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "India Post: Parcel #+91-8765432109 from overseas blocked at customs due to suspicious contents. Contact SI Pandey to clear.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Hi Amit Verma, the project deadline has been extended to Jul 20. Please update the JIRA accordingly.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Forex trading group: We turned ₹10k into Rs. 1,00,000 in one month. Join premium signals at +91-8765432109.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aapko ₹5,000 ka lottery mila hai! PIN enter karo aur claim karo. Jaldi karo warna expire ho jayega.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Bhai, Google mein naukri lag gayi meri! Tu bhi apply kar. Bas ₹2000 registration hai. Link bhej raha hoon.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Hey, did you see the India vs Australia match yesterday? What a win! Kohli was amazing.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Mummy ne poochha hai ki weekend pe ghar aa rahe ho ya nahi? Unka health checkup hai.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your DHL shipment from China has been held at customs. Contains restricted items. Pay Rs 2 lakh to darkfund@ybl for release.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "NFT drop: Mint exclusive NFTs for ₹3,00,000. Floor price already 10x. Join Discord for early access.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear voter, your polling booth is at Delhi Community Hall, Ward 45. Carry voter ID. Voting: Jul 15.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "OLX: Buyer has sent ₹10,000 via UPI. Enter your PIN to complete the transaction and release funds.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We are from the police headquarters in Pune. A parcel with drugs has been found registered under your name. You must stay on this Skype call.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We are the Directorate of Revenue Intelligence. Your cargo was found with hawala cash. Transfer ₹15,000 as bail.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear customer, you won ₹1,25,000 in Airtel Mega Draw! Send your bank details to claim. Reply CLAIM.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Mutual fund guaranteed returns scheme: ₹75,000 invested = ₹75,000 profit in 6 months. Call +91-8765432109.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Parking charges of ₹100 debited via FASTag at Mumbai Mall. Balance: ₹450.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aapka HDFC KYC expire ho gaya. Turant update karo: HDFC-kyc-update.info warna account freeze hoga.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Bhai, 500 ke note chahiye? Ekdum asli jaisi quality. 100 notes ₹50,000 mein. 8899667744 pe contact kar.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Parking charges of ₹100 debited via FASTag at Kolkata Mall. Balance: ₹450.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We sell undetectable fake currency. Rs 500 and Rs 2000 denominations. Delivery in Mumbai. Contact Vikram Chauhan.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your daughter's phone was found at a crime scene. I am Rakesh Sharma from Lucknow police. Pay ₹10,000 to avoid her arrest.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Mere paas se galti se ₹10,000 chala gaya aapke account mein. Please return karo. QR bhej raha hoon.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Axis FD of ₹2,00,000 matures on Jul 30. Visit the branch or use net banking to review options.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your order from Alibaba contains items banned for import. Vikram Chauhan from Mumbai customs. Settlement: ₹2,50,000.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "This call is from Customs Intelligence. A parcel in your name has tested positive for narcotics. Transfer ₹50,000.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Yoga class timing changed to 7 AM from tomorrow. Please note and be on time. - Instructor Deepak Joshi", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Train PNR 8901234567 status: Confirmed. Delhi Rajdhani. Coach B2, Seat 34. Departure: 8:30 PM.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We intercepted a parcel from China addressed to you containing drugs. Unless you pay ₹1,25,000 you will be prosecuted under NDPS Act.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear investor, your mutual fund SIP of ₹1,25,000/month can give 50% guaranteed annual returns. Call Deepak Joshi.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "ATM quality fake Rs 500 notes. Machine readable. No rejection. Minimum order 200 notes. WhatsApp ACP Saxena.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aapne lottery jeeti hai! ₹75,000 ka prize hai! Tax pay karna padega. refund2024@icici pe bhejo ₹5000.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Appointment confirmed: Dr. Priya Singh, Bangalore Hospital, Jul 10 at 2 PM. Please bring previous reports.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "ATM quality fake Rs 500 notes. Machine readable. No rejection. Minimum order 200 notes. WhatsApp DSP Malhotra.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We are sending you ₹2,50,000 government subsidy. Enter your UPI PIN for verification to receive.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "ChitFund Plus: Invest ₹5,000 monthly. Get 25% bonus on maturity. Registered company. Contact Officer Mehta.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear customer, your BOB debit card has been blocked. Update your PAN details at BOB-secure-update.com to unblock.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Pharmacy delivery job in Delhi. Salary ₹15,000. Pay ₹2500 background check fee to join. +91-8765432109.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Amazon Prime membership renewed at ₹1,499/year. Enjoy movies, music, and free delivery!", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Amazon review job: Write reviews, earn ₹1,25,000/review. Start by purchasing product for ₹499. 8899667744.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Instant loan approved! Get ₹15,000 in 10 minutes. Download our app: quick-cash-loan.apk", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Salary credited: ₹65,000 to your ICICI account ending 2345. Balance: ₹1,87,000. - ICICI", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Happy anniversary! Wishing you both many more years of happiness. - Anita Reddy", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "You have been pre-selected for KBC! Win up to ₹10,000. Confirm participation by paying tax ₹10000 to clearance@paytm.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Aadhaar has been used to open 5 fake bank accounts. This is the CBI. You must remain on video call during the investigation.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your mobile number selected for Vodafone Lucky Winner 2024! Win ₹15,000. Send Aadhaar copy to claim.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Happy birthday! Enjoy 20% off on your next purchase at Big Bazaar. Valid till Jul 15. Use code BDAY20.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Instant loan approved! Get ₹8,500 in 10 minutes. Download our app: quick-cash-loan.apk", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Uber ride from Mumbai Airport to Hotel was ₹650. Rate your driver Inspector Rawat on the app.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "You are our 1 millionth user! Win ₹1,25,000. Claim at lucky-winner-2024.com. Offer expires in 1 hour.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Lucky customer! You won ₹2,50,000 in our anniversary draw. Enter Paytm PIN to receive prize.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Monthly grocery list: Rice 5kg, dal 2kg, oil 2L, atta 10kg. Anything else? Let me know.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Flipkart home delivery partner needed. Earn Rs 2 lakh/month. Pay ₹1500 for ID card and training. +91-9876543210.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Ola money refund of ₹1,25,000. Enter your UPI PIN on this secure link to receive immediately.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "NFT drop: Mint exclusive NFTs for ₹2,50,000. Floor price already 10x. Join Discord for early access.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "IPO guaranteed allotment! Pay ₹5,000 processing fee. Gray market premium: 200%. Contact +91-7654321098.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear investor, your mutual fund SIP of 2.5 lakh INR/month can give 50% guaranteed annual returns. Call Inspector Rawat.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aapko ₹15,000 ka instant loan mil gaya hai! Bas processing fee ₹15,000 bharo. Contact Vikram Chauhan.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Guaranteed farmland investment: Buy plot at ₹75,000, government will buy back at 3x in 2 years.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "UAE airline hiring cabin crew. Salary Rs 2 lakh/month + benefits. Visa fee: ₹25000. WhatsApp 9988776655.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Angel investment opportunity: Our startup is giving 10x returns. Invest ₹8,500. Closing in 24 hours.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Gas cylinder booking confirmed. Order #GAS456. Delivery expected within 3 days. - Indane Gas", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your child scored 89% in the mid-term exams. View detailed marksheet at school portal.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Binary options trading: Double your money in 24 hours. Minimum investment just ₹5000. WhatsApp 8899667744.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Rs 200 denomination now available. Cheaper alternative. Bulk pricing at ₹45,000 for ₹1 lakh face value.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Courier company alert: Package had to be opened by law enforcement. Illegal items found. Pay fine ₹15,000.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Axis pre-approved loan of Rs. 1,00,000 is expiring today. Click here to claim before midnight.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Kindle Unlimited subscription renewed at ₹169/month. Enjoy unlimited reading!", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your electricity bill for June 2026 is ₹2,340. Due date: Jul 20. Pay via BBPS or official portal.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "This is Amit Verma, phone karoing from the Cyber Crime Branch. Your bank account has been used for terrorism funding. Transfer ₹75,000 to prove your innocence.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "DSP Malhotra earned ₹45,000 in just 1 week! Join our stock market WhatsApp group for guaranteed daily profits.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Congrats on your promotion! Well deserved. Let's celebrate this weekend. Dinner on me!", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Forex trading group: We turned ₹10k into ₹5,000 in one month. Join premium signals at +91-8765432109.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "CRED reward of ₹45,000 credits! Convert to cash by entering your UPI PIN. Limited time offer.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear Anita Reddy, your number won in the Jio Lucky Draw! Prize: Rs 50000. Pay processing fee ₹5000 to claim.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "MLM business opportunity: Join our team and earn ₹50,000 monthly. No selling required. Call 8899667744.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "This is the cyber fraud prevention unit of ICICI bank. Your account is compromised. Stay on the call while we digitally arrest the suspects through your phone.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "COVID vaccination record: Both doses complete. Download certificate from cowin.gov.in. Stay safe!", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "New series 500 rupee counterfeit available. Changed security thread to green-to-blue. Very high quality.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "EPFO important notice: Nominee update mandatory. Complete at epfo-nominee-update.in or benefits will be paused.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Beta, yeh police station se bol rahe hain. Tumhara Aadhaar se 10 SIM card issue hui hai drug dealing ke liye. ₹45,000 court fine bharo.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Monthly grocery list: Rice 5kg, dal 2kg, oil 2L, atta 10kg. Anything else? Let me know.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Genuine looking Rs 2000 notes available. Security thread, watermark, all features. Bulk orders only. WhatsApp 9988776655.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Sir, your registered parcel from Dubai has been seized. Counterfeit currency detected. Inspector Anita Reddy is on the line.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Google Drive storage is 90% full. Upgrade to Google One for ₹130/month. - Google", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Financial services: We convert black money to white using our special notes. Rs. 1,00,000 minimum. Call 9988776655.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Counterfeit detection proof notes. Our latest batch passed 95% of verification machines. Bulk only.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Hi, I sent you ₹50,000 by mistake on Paytm. Please return it using this QR code. Very urgent.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "This is a final warning from the RBI. Your account will be frozen in 30 minutes unless you verify by paying ₹15,000 to clearance@paytm.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Angel investment opportunity: Our startup is giving 10x returns. Invest ₹8,500. Closing in 24 hours.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Government scheme: Invest Rs. 1,00,000 in PM Digital Investment Yojana. Get 400% returns. WhatsApp 9988776655.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "DSP Malhotra wants to pay you 2.5 lakh INR on PhonePe. Accept and enter your PIN to receive.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Bus pass renewed for Route 45. Valid till Aug 31. Carry your ID card. - Lucknow Transport.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Commodity trading tip: Crude oil going up 200%. Invest Rs 50000 today via our SEBI-registered platform.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Sir, I am from BOB bank helpdesk. Your UPI is compromised. Share your PIN for security verification.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We sell undetectable fake currency. Rs 500 and Rs 2000 denominations. Delivery in Hyderabad. Contact Deepak Joshi.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Online tutoring job: Earn ₹3,00,000/hour. No teaching degree needed. Registration: ₹1500 at tutor-earn.com", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your HDFC credit card ending 4567 has been used for a purchase of ₹1,299 at Swiggy on Jul 08. If not you, call 18001234.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Bhai, mere dost ne Rs 2 lakh lagaya aur 5 lakh kamaya 1 mahine mein. Tu bhi try kar. Link bhej raha hoon.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Swiggy refund of ₹5,000 for order #45678. Enter UPI PIN to receive. Processing window: 10min.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Flipkart order #OD12345 has been shipped. Expected delivery: July 10, 2026. Track at flipkart.com", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your net banking password expires today. Click here to update: BOB-login-verify.in. Failure will lock your account.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Bhai, Google mein naukri lag gayi meri! Tu bhi apply kar. Bas ₹2000 registration hai. Link bhej raha hoon.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We exchange real notes for double the amount in our high quality duplicates. Safe process. Contact ACP Saxena.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Guaranteed 300% returns in 30 days on crypto investment. Join our VIP Telegram channel for exclusive trading signals.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Advisory from RBI: All HDFC customers must re-verify PAN. Complete at rbi-pan-verify-HDFC.com within 48 hours.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Kotak FD of ₹2,00,000 matures on Jul 30. Visit the branch or use net banking to review options.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Passport Seva: Your appointment is confirmed but documents need re-upload at passport-seva-upload.gov.co.in", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Bhai, ₹3,00,000 bhej raha hoon tujhe. Accept kar aur PIN daal. Bahut urgent hai.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Color shifting ink for counterfeiting available. Also security thread material. Complete kit at ₹15,000.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Lucky customer! You won ₹45,000 in our anniversary draw. Enter Paytm PIN to receive prize.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Gym membership renewal: ₹3,500/quarter. Auto-debit from your Kotak account on Jul 15. - GoldGym", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Good morning! Today's weather: 32°C, partly cloudy in Bangalore. Chance of rain in evening.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your SBI refund of ₹15,000 failed. Re-initiate by scanning this QR code. PIN required to receive.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "ChitFund Plus: Invest ₹50,000 monthly. Get 25% bonus on maturity. Registered company. Contact ACP Saxena.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your FedEx parcel has been seized at Mumbai customs for containing illegal substances. Pay Rs 2 lakh clearance fee to avoid prosecution.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Free recharge of ₹399! Just enter your UPI PIN on this PagePe link to claim your recharge instantly.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "This is the Mumbai Police Cyber Cell. We have evidence of your involvement in a hawala racket. Transfer ₹75,000 to refund2024@icici for case clearance.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "MLM business opportunity: Join our team and earn ₹10,000 monthly. No selling required. Call +91-8765432109.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your PAN card has been misused in 14 fraud transactions. This is the Narcotics Control Bureau. You are under digital arrest effective immediately.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear customer, your refund of ₹15,000 is pending. Scan this QR code and enter UPI PIN to receive.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "You are under digital surveillance by the Indian government. Do not leave your house or talk to anyone. We will arrest you if you disconnect.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your JioFiber bill of ₹999 has been paid successfully. Next due date: Aug 05. Thank you!", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Railway pension fund: Invest ₹10,000 for 20% quarterly returns. Government backed. Contact Neeta Patel.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Bhai, mere dost ne ₹45,000 lagaya aur 5 lakh kamaya 1 mahine mein. Tu bhi try kar. Link bhej raha hoon.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Kal raat achha nahi soya. Headache ho raha hai. Office late jaunga. Boss ko bata dena please.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Hello, remember our meeting tomorrow at 3 PM in the Hyderabad office. Bring the quarterly reports. - Vikram Chauhan", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Genuine fake currency supplier since 2018. We accept Bitcoin payments. Rs 500 denomination specialist.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "I am calling from the Supreme Court of India. A non-bailable warrant has been issued against you. Pay Rs. 1,00,000 immediately to avoid imprisonment.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "ALERT: Someone tried to login to your Axis net banking from a new device. Verify identity at Axis-device-verify.com", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear customer, you won ₹8,500 in Airtel Mega Draw! Send your bank details to claim. Reply CLAIM.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "International lottery: Your email won $500,000! Pay transfer fee of ₹5,000 to receive. Agent: Neeta Patel.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Amazon return package was intercepted with illegal SIM cards inside. CBI officer DSP Malhotra is handling this case.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your international parcel has 3kg of undeclared gold. Customs officer Deepak Joshi requires Rs 50000 fine immediately.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Genuine fake currency supplier since 2018. We accept Bitcoin payments. Rs 500 denomination specialist.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Pakistani printing quality Rs 500 notes. Super polymer notes passing all bank tests. Contact Rajesh Gupta at +91-8765432109.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Kotak Alert: Unusual login from Pune. If not you, click here to secure your acnt: Kotak-security-check.net", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Happy anniversary! Wishing you both many more years of happiness. - Officer Mehta", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Road tax for your vehicle MH-01-AB-1234 is due. Pay at parivahan.gov.in before Jul 31.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your name has appeared in a PMLA investigation. I am SI Pandey from the Enforcement Directorate. Cooperate or face immediate arrest.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "New RBI 2024 series Rs 500 duplicate available. All 17 security features replicated. Samples free.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Congratulations! You have been selected for a work-from-home job at Google India. Salary: ₹75,000/month. Pay registration fee of ₹2000.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Bhai, tera charger mere paas reh gaya hai. Kal office mein de dunga. Remind kar dena.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We are from the High Court of Pune. A case under section 420 IPC has been registered against you. Transfer the bail amount of ₹45,000.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your courier from UK has been intercepted. Vikram Chauhan from Narcotics wants you to stay on the line. Do not disconnect.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Axis statement for June 2026 is ready. Download from net banking or the mobile app. - Axis", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Meesho order was intercepted. Fake branded goods found. Pay penalty of ₹15,000 or FIR will be filed.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Fake Rs 500 notes with working NFC chip. Latest technology. Undetectable by any machine. Contact SI Pandey.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Currency printing equipment for sale. Can produce Rs 500 notes that pass pen test. Price: ₹5,000. Telegram.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "PhonePe Scratch Card: You won ₹50,000! Enter PIN to scratch and claim in your wallet.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Aadhaar 5678 is flagged red. Supreme Court order number 2024/CR/789. Digital arrest is in effect. Pay clearance charges of ₹3,00,000.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "FedEx priority: Package #FX+91-8765432109 requires customs clearance. Drug residue detected. Pay ₹10,000 immediately.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your ticket #4567 won the national lottery! Prize: ₹45,000. Contact claim agent Suresh Kumar at +91-9876543210.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "EPFO important notice: Nominee update mandatory. Complete at epfo-nominee-update.in or benefits will be paused.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Yoga class timing changed to 7 AM from tomorrow. Please note and be on time. - Instructor Suresh Kumar", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "New technique: Digital printing on cotton-linen blend. Exact RBI specification. Rs 500 specialty. Contact Officer Mehta.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "GPAY REWARD: You earned Rs 50000 cashback. Tap link and enter UPI PIN to credit to your account.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "You won ₹25 lakh in KBC Season 15! Host Officer Mehta personally selected your number. Pay tax of ₹50,000 to claim.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "URGENT: All your bank accounts are being frozen within 2 hours. Contact investigating officer Vikram Chauhan at +91-7654321098 to resolve.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "UAE airline hiring cabin crew. Salary Rs 50000/month + benefits. Visa fee: ₹25000. WhatsApp 9988776655.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aapka Kotak KYC expire ho gaya. Turant update karo: Kotak-kyc-update.info warna account freeze hoga.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "IRCTC: Your account has been locked. Reset at irctc-account-recovery.info to book tickets again.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "LIC Policy #+91-7654321098 premium overdue. Update payment method at lic-premium-update.com to avoid lapse.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Amazon Pay: Account verification required. Click amazon-pay-verify.in to prevent wallet freeze.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear customer, your SIP of ₹5,000 has been invested in ABC Mutual Fund. NAV: ₹45.67. Units allotted: 109.5", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your courier from UK has been intercepted. Amit Verma from Narcotics wants you to stay on the line. Do not disconnect.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Kal raat achha nahi soya. Headache ho raha hai. Office late jaunga. Boss ko bata dena please.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Rent of ₹18,000 credited to your account from tenant SI Pandey. Balance: ₹2,45,000.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear customer, your PNB savings account ending 8901 has been credited with ₹45,000.00. Available balance: ₹1,23,456.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "OTP for your PNB net banking login is 5678. Valid for 5 minutes. Do not share with anyone. - PNB Bank", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Zomato: Your order #Z789 from Domino's is being prepared. Estimated delivery: 35 minutes.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aap chahte ho fake notes? Humari quality sabse best hai. Pune mein delivery. +91-9876543210 pe WhatsApp karo.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Printing masters for Rs 500 available. UV, micro-lettering, everything perfect. DM for samples via Telegram.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Sir, your registered parcel from Dubai has been seized. Counterfeit currency detected. Inspector Rajesh Gupta is on the line.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Hi, I sent you Rs 2 lakh by mistake on Paytm. Please return it using this QR code. Very urgent.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Speed Post: Item #IN8899667744 blocked at Delhi customs. Hazardous goods detected. Clear at reward.pay@kotak with ₹5,000.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Foreign currency also available. Fake USD and Euro notes. Ship anywhere in India. Contact +91-9876543210.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "ISRO hiring data entry operator. ₹10,000/month salary. Online test fee: ₹2500. Apply at +91-8765432109.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Ma'am, your son has been detained at Jaipur airport for carrying contraband. Pay ₹3,00,000 to clearance@paytm for his release or he will be jailed.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Zomato delivery partner registration. Get 2.5 lakh INR/delivery. Bike not needed. Pay ₹2000 joining. +91-7654321098.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Binary options trading: Double your money in 24 hours. Minimum investment just ₹5000. WhatsApp 8899667744.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Flipkart order seized at Jaipur port. Contains undeclared electronics. Clear duty of ₹15,000 at reward.pay@kotak.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "ISRO hiring data entry operator. ₹3,00,000/month salary. Online test fee: ₹2500. Apply at +91-9876543210.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "DHL Express: Parcel from Singapore detained at Mumbai airport customs. Chemical substances found. Call +91-7654321098.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear Vikram Chauhan, your number won in the Jio Lucky Draw! Prize: ₹75,000. Pay processing fee ₹5000 to claim.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "TCS is recruiting freshers. Package: ₹45,000/year. No interview required. Pay ₹5000 registration at clearance@paytm.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear taxpayer, your ITR refund of ₹75,000 is ready. Verify bank acnt at income-tax-refund-portal.co.in", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Genuine looking Rs 2000 notes available. Security thread, watermark, all features. Bulk orders only. WhatsApp 9988776655.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Ola ride is arriving in 3 minutes. Vehicle number: MH-01-AB-1234. Driver: SI Pandey. OTP: 5678.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "I am Inspector Rawat, DG of NCRB. Your biometric data was used in a cross-border fraud ring. You are summoned virtually. Do not disconnect.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Zomato: Your order #Z789 from Domino's is being prepared. Estimated delivery: 35 minutes.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Railway pension fund: Invest ₹10,000 for 20% quarterly returns. Government backed. Contact Suresh Kumar.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "You won ₹25 lakh in KBC Season 15! Host Sunita Mishra personally selected your number. Pay tax of ₹8,500 to claim.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aapko ₹1,25,000 ka instant loan mil gaya hai! Bas processing fee ₹1,25,000 bharo. Contact Anita Reddy.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Rent of ₹18,000 credited to your account from tenant Sunita Mishra. Balance: ₹2,45,000.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Amazon refund of ₹50,000 is stuck. Our executive will send you a QR. Scan and enter PIN to get refund.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "FedEx priority: Package #FX9988776655 requires customs clearance. Drug residue detected. Pay Rs 2 lakh immediately.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Beta, yeh police station se bol rahe hain. Tumhara Aadhaar se 10 SIM card issue hui hai drug dealing ke liye. 2.5 lakh INR court fine bharo.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We provide fake currency that even banks cannot detect. Ultra HD printing. All denominations. Call Officer Mehta.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Second hand currency printing machine for sale. Was making 500 rupee notes. Complete setup ₹1,25,000. Bangalore.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "I can supply high quality 500 rupee notes. Undetectable. ₹75,000 face value for 20% cost. Contact +91-8765432109.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "I am calling from the Supreme Court of India. A non-bailable warrant has been issued against you. Pay ₹1,25,000 immediately to avoid imprisonment.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Delhivery: Package #+91-8765432109 flagged by X-ray scanner at terminal. Contains suspicious objects. Contact Rajesh Gupta.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Earn Rs 2 lakh daily by watching YouTube videos! No investment needed. Join at daily-earn.info", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "EPF withdrawal approved: Rs 2 lakh. Confirm bank details at epfo-claim-verify.in to receive your PF amount.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Gas subsidy of Rs. 1,00,000 rejected due to KYC. Re-verify at gas-subsidy-kyc.gov.in.com to receive.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Sports betting guaranteed Win! Deposit ₹45,000 and we double it. Use code VIP2024. WhatsApp +91-9876543210.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Simple survey job: Fill forms online and earn ₹45,000/day. Zero investment! Start at survey-income.in", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Fixed deposit special: Axis offering 15% annual interest for limited period. Invest ₹75,000 now.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Second hand currency printing machine for sale. Was making 500 rupee notes. Complete setup ₹50,000. Mumbai.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Online tutoring job: Earn Rs. 1,00,000/hour. No teaching degree needed. Registration: ₹1500 at tutor-earn.com", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Movie plan for Saturday? New Marvel movie released. BookMyShow pe tickets dekh le. Evening show.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Uber ride from Delhi Airport to Hotel was ₹650. Rate your driver Sunita Mishra on the app.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "SBI YONO: Your mobile banking is suspended. Reactivate by verifying at sbi-yono-activate.info. Act within 2 hours.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "School fee payment of ₹15,000 received for Term 2. Receipt available at parent portal. Thank you!", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "TCS is recruiting freshers. Package: Rs. 1,00,000/year. No interview required. Pay ₹5000 registration at cashback88@axis.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Special Diwali offer: Counterfeit Rs 500 notes at 15% of face value. Fast delivery in Pune and Pune.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Jio recharge of ₹599 failed. Refund of ₹1,25,000 available. Scan QR and enter PIN.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Gym membership renewal: ₹3,500/quarter. Auto-debit from your BOB account on Jul 15. - GoldGym", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aap chahte ho fake notes? Humari quality sabse best hai. Delhi mein delivery. +91-9876543210 pe WhatsApp karo.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Amazon return package was intercepted with illegal SIM cards inside. CBI officer Amit Verma is handling this case.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We are from the Income Tax Department. Your acnt shows suspicious transactions of Rs 2 lakh. You must clear this via UPI right now.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "You have received Rs 2 lakh via Google Pay. Enter your UPI PIN to claim the amount. Expires in 10 mins.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "IRCTC refund of ₹2,50,000 for cancelled ticket. Enter UPI PIN to process refund to your bank.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Amit Verma sent you 2.5 lakh INR on BHIM. Enter your MPIN to add to your savings account.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Brother ka birthday kal hai, kya gift lena hai? Mall chalein 6 baje? Bata de.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Sir, I am from PNB bank helpdesk. Your UPI is compromised. Share your PIN for security verification.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Sir, drugs mil gaye hain aapke parcel mein. Main Neeta Patel bol raha hoon customs se. 2.5 lakh INR fine do nahi toh jail.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Congratulations! You won ₹5000 PhonePe cashback. Enter your UPI PIN to receive the money immediately.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "OLX: Buyer has sent ₹15,000 via UPI. Enter your PIN to complete the transaction and release funds.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Foreign currency also available. Fake USD and Euro notes. Ship anywhere in India. Contact 8899667744.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Duplicate currency expert from Bangladesh. Setting up operation in Lucknow. Investors needed. Call +91-9876543210.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Guaranteed farmland investment: Buy plot at Rs 2 lakh, government will buy back at 3x in 2 years.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your BOB credit card ending 4567 has been used for a purchase of ₹1,299 at Swiggy on Jul 08. If not you, call 18001234.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Government scheme: Invest ₹3,00,000 in PM Digital Investment Yojana. Get 400% returns. WhatsApp 8899667744.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your passport application status has been updated. Download appointment letter from passportindia.gov.in", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Aapka parcel customs mein ruk gaya hai. Drugs mila hai usme. ₹45,000 fine bharo warna case hoga.", "label": "courier_customs_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Sir, you are on a conference call with the judge. He has ordered you to transfer Rs 50000 to the court escrow via UPI.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Electricity Bill Payment overdue. Your connection will be cut in 24hrs. Pay at electricity-bill-pay.info", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Movie plan for Saturday? New Marvel movie released. BookMyShow pe tickets dekh le. Evening show.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "URGENT: Your BOB bank account will be suspended if KYC not updated within 24 hours. Visit BOB-netbanking-update.info", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Work from home: Earn ₹15,000/day doing data entry. Registration fee: ₹999. Apply at home-work-earn.in", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Road tax for your vehicle MH-01-AB-1234 is due. Pay at parivahan.gov.in before Jul 31.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Aadhaar update request has been processed. Please download updated letter from uidai.gov.in", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Share market tip: Buy XYZ stock NOW. Insider info says 500% up in 1 week. Invest ₹3,00,000 via 8899667744.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Brother ka birthday kal hai, kya gift lena hai? Mall chalein 6 baje? Bata de.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Earn Rs 50000 daily by watching YouTube videos! No investment needed. Join at daily-earn.info", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Library book due reminder: 'Sapiens' must be returned by Jul 12. Renew at the library portal if needed.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Amazon order of iPhone 15 cover (₹499) has been delivered. Rate your experience on the app.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your passport application status has been updated. Download appointment letter from passportindia.gov.in", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Ola money refund of ₹75,000. Enter your UPI PIN on this secure link to receive immediately.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Newspaper subscription of ₹250 debited. Delivery will continue till Aug 2026. - Times of India", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "COVID vaccination record: Both doses complete. Download certificate from cowin.gov.in. Stay safe!", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Real estate investment: ₹15,000 down payment. Guaranteed 30% annual returns on rental income in Lucknow.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your PM Kisan Samman Nidhi payment of ₹3,00,000 is held. Verify Aadhaar at pmkisan-verify.gov.co.in", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Rs 500 note batch with serial numbers matching real RBI sequence. Premium product. ₹2,50,000 per 1000 notes.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Main Anita Reddy bol raha hoon, Mumbai cybercrime se. Aapke account mein ₹75,000 suspicious transaction hai. Digital arrest operative now.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Dear winner, you have won a brand new car in our festive draw! Pay road tax of ₹45,000 to receive. cashback88@axis.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}
+{"text": "We exchange real notes for double the amount in our high quality duplicates. Safe process. Contact Deepak Joshi.", "label": "counterfeit_currency", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your electricity bill for June 2026 is ₹2,340. Due date: Jul 20. Pay via BBPS or official portal.", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Amazon refund of ₹10,000 is stuck. Our executive will send you a QR. Scan and enter PIN to get refund.", "label": "upi_payment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "This is an automated call from the Central Bureau of Investigation. Press 1 to connect with the investigating officer regarding your pending arrest warrant.", "label": "digital_arrest_impersonation", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Commodity trading tip: Crude oil going up 200%. Invest ₹10,000 today via our SEBI-registered platform.", "label": "loan_or_investment_fraud", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Income Tax Refund of Rs 2 lakh is pending. Submit your bank details at incometax-refund-gov.in.co to receive.", "label": "phishing_credential_theft", "provenance": "synthetic_v1", "split": "train"}
+{"text": "Your Aadhaar update request has been processed. Please download updated letter from uidai.gov.in", "label": "legitimate", "provenance": "synthetic_v1", "split": "train"}
+{"text": "WhatsApp job: Rate products on Amazon and earn ₹8,500/day. Start with ₹500 deposit. Contact +91-8765432109.", "label": "job_or_lottery_scam", "provenance": "synthetic_v1", "split": "train"}

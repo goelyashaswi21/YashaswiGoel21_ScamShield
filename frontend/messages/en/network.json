@@ -1,0 +1,23 @@
+{
+  "header": {
+    "title": "Fraud Network Mapping",
+    "subtitle": "Bipartite Component Graph Rendering"
+  },
+  "stats": {
+    "clusters": "CLUSTERS",
+    "flag_nodes": "FLAG NODES"
+  },
+  "search": {
+    "placeholder": "Search entities..."
+  },
+  "panel": {
+    "details": "{type} Details",
+    "risk_assessed": "Risk Assessed",
+    "connections": "Connections",
+    "edges": "Edges",
+    "core_infrastructure": "Core Infrastructure",
+    "core_desc": "High degree centrality ({centrality}). This node acts as a bridge orchestrating multiple fraud cases.",
+    "extracted_threats": "Extracted Threat Indicators",
+    "involved_cases": "Involved Cases"
+  }
+}

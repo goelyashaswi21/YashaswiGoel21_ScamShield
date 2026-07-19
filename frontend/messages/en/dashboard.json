@@ -1,0 +1,41 @@
+{
+  "header": {
+    "title": "Command Center",
+    "subtitle": "Intelligence Fusion Dashboard — Real-time threat monitoring",
+    "live": "LIVE"
+  },
+  "stats": {
+    "total_cases": "Total Cases",
+    "cases_today": "Cases Today",
+    "campaigns": "Campaigns",
+    "avg_confidence": "Avg Confidence",
+    "critical": "Critical",
+    "high_risk": "High Risk"
+  },
+  "tabs": {
+    "live_feed": "Live Case Feed",
+    "active_campaigns": "Active Campaigns ({count})"
+  },
+  "states": {
+    "loading": "Loading intelligence data...",
+    "no_cases": "No cases detected yet.",
+    "no_campaigns": "No campaign clusters detected yet."
+  },
+  "cards": {
+    "generated_via": "Report generated via",
+    "confidence": "Confidence",
+    "chain_of_custody": "Chain of Custody",
+    "action": "Action",
+    "module": "Module",
+    "details": "Details",
+    "red_flags": "Identified Red Flags",
+    "recommendation": "Recommendation",
+    "generated_at": "Generated at",
+    "download_case": "Intelligence File Package (.pdf)",
+    "generating": "Generating...",
+    "threat_types": "Threat Types",
+    "cities": "Cities",
+    "shared_identifiers": "Shared Identifiers",
+    "download_campaign": "Campaign Intelligence Package"
+  }
+}

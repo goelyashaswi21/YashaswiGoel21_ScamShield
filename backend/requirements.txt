@@ -1,0 +1,12 @@
+fastapi==0.139.0
+uvicorn[standard]==0.34.0
+pydantic==2.13.4
+python-dotenv==1.2.2
+openai
+pytest
+reportlab
+python-multipart
+networkx
+twilio
+sqlalchemy
+gunicorn==21.2.0
