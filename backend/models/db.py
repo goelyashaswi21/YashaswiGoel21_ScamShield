@@ -2,6 +2,7 @@ from sqlalchemy import create_engine, Column, String, Integer, Float, ForeignKey
 from sqlalchemy.orm import declarative_base, relationship, sessionmaker
 import datetime
 import json
+import os
 import uuid
 
 Base = declarative_base()
@@ -122,8 +123,13 @@ class DBChainOfCustodyEntry(Base):
     case = relationship("DBCase", back_populates="chain_of_custody")
 
 # ENGINE SETUP
-# Use SQLite for portability during hackathon but SQLAlchemy guarantees Postgres translation
-_engine = create_engine("sqlite:///./scamshield_intel.db", connect_args={"check_same_thread": False})
+# Prefer the deployment-provided DATABASE_URL, but fall back to a local SQLite file.
+DATABASE_URL = os.environ.get("DATABASE_URL", "sqlite:///./scamshield_intel.db")
+engine_kwargs = {}
+if DATABASE_URL.startswith("sqlite"):
+    engine_kwargs["connect_args"] = {"check_same_thread": False}
+
+_engine = create_engine(DATABASE_URL, **engine_kwargs)
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=_engine)
 
 def init_db():
